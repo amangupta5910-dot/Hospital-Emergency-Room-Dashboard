@@ -73,7 +73,7 @@ The dataset contains:
 ## 📸 Dashboard Preview
 <br>
 
-<img src=>
+<img src="https://github.com/amangupta5910-dot/Hospital-Emergency-Room-Dashboard/blob/main/Hospital%20Dashboard%20Final%20.jpg" alt="Image Description" width="600">
 <br><br>
 
 ---
